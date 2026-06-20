@@ -1,5 +1,10 @@
 # envdoc
 
+[![npm](https://img.shields.io/npm/v/@bobfromarcher/envdoc?color=cb3837&logo=npm)](https://www.npmjs.com/package/@bobfromarcher/envdoc)
+[![CI](https://github.com/bobfromarcher/envdoc/actions/workflows/ci.yml/badge.svg)](https://github.com/bobfromarcher/envdoc/actions/workflows/ci.yml)
+[![license](https://img.shields.io/npm/l/@bobfromarcher/envdoc?color=blue)](LICENSE)
+[![zero deps](https://img.shields.io/badge/dependencies-0-success)](package.json)
+
 > Find every environment variable your code reads, then document it. Generate a `.env.example`, a Markdown table, or **fail CI on undocumented variables**. **Zero dependencies. Zero AI.**
 
 Environment variables are the most common source of "works on my machine" — a
