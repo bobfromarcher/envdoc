@@ -1,8 +1,8 @@
 {
   "name": "@bobfromarcher/envdoc",
   "publishConfig": { "access": "public" },
-  "version": "1.0.0",
-  "description": "Find every environment variable your code reads, then document it — generate .env.example, a Markdown table, and fail CI on undocumented vars. Zero dependencies.",
+  "version": "1.0.1",
+  "description": "Find every environment variable your code reads, then document it - generate .env.example, a Markdown table, and fail CI on undocumented vars. Zero dependencies.",
   "bin": {
     "envdoc": "bin/envdoc.js"
   },
