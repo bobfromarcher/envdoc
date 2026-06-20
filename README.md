@@ -27,9 +27,9 @@ they're documented.
 ## Install
 
 ```bash
-npm install -g envdoc-cli
+npm install -g @bobfromarcher/envdoc
 # or run once:
-npx envdoc-cli
+npx @bobfromarcher/envdoc
 ```
 
 ## Languages
@@ -67,7 +67,7 @@ envdoc src --markdown > ENV.md
 
 ```yaml
 # .github/workflows/env.yml
-- run: npx envdoc-cli --check
+- run: npx @bobfromarcher/envdoc --check
 ```
 
 The build fails the moment someone references a variable that isn't documented —
