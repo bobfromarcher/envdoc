@@ -1,0 +1,26 @@
+{
+  "name": "envdoc-cli",
+  "version": "1.0.0",
+  "description": "Find every environment variable your code reads, then document it — generate .env.example, a Markdown table, and fail CI on undocumented vars. Zero dependencies.",
+  "bin": {
+    "envdoc": "bin/envdoc.js"
+  },
+  "scripts": {
+    "test": "node test/test.js",
+    "start": "node bin/envdoc.js"
+  },
+  "keywords": [
+    "env", "dotenv", "environment-variables", "cli", "env-example",
+    "documentation", "ci", "zero-dependency", "devtools", "ripgrep"
+  ],
+  "author": "bobfromarcher",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bobfromarcher/envdoc.git"
+  },
+  "bugs": { "url": "https://github.com/bobfromarcher/envdoc/issues" },
+  "homepage": "https://github.com/bobfromarcher/envdoc#readme",
+  "engines": { "node": ">=16" },
+  "files": ["bin/", "README.md", "LICENSE"]
+}
