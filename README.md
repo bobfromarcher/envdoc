@@ -31,7 +31,7 @@ envdoc [path] [options]
 
 | Option | Description |
 | --- | --- |
-| `--write` | Write or update `.env.example` (existing values are kept) |
+| `--write` | Create `.env.example` or append missing variable names. Existing text is preserved. |
 | `--check` | Exit 1 if code uses vars missing from `.env.example` |
 | `--markdown`, `--md` | Print a Markdown table of all referenced variables |
 | `--json` | Print raw JSON |
@@ -43,7 +43,7 @@ envdoc [path] [options]
 
 ```bash
 envdoc                      # summary for the current directory
-envdoc --write              # regenerate .env.example, keeping known values
+envdoc --write              # create .env.example or append missing names
 envdoc src --markdown > ENV.md
 ```
 
@@ -54,7 +54,7 @@ envdoc src --markdown > ENV.md
 - run: npx @bobfromarcher/envdoc --check
 ```
 
-The build fails the moment someone references a variable that is not documented, so your code and your `.env.example` stay in sync.
+For a first run, use `--check` to see which declarations your example is missing. If your sources are under `src` and `.env.example` is at the project root, run `npx @bobfromarcher/envdoc src --check --env .env.example` from that root. Check the scope and findings before adding the command to CI.
 
 ## Fast path
 
